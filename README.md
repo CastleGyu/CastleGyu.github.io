@@ -24,31 +24,4 @@
 
 ---
 
-<h3 align="center">사전준비 작업</h3>
-
-```
-# 그래프에 적용할 한글 폰트 다운로드
-!sudo apt-get install -y fonts-nanum
-!sudo fc-cache -fv
-!rm ~/.cache/matplotlib -rf
-```
-```
-from google.colab import drive
-from IPython.display import display
-import pandas as pd
-import matplotlib.pyplot as plt
-import numpy as np
-
-# 한글 폰트 그래프에 적용
-plt.rc('font', family='NanumBarunGothic') 
-plt.rcParams['axes.unicode_minus'] = False
-
-drive.mount('/content/drive')
-
-# CSV 데이터 파일 각각 데이터프레임에 저장
-df_24 = pd.read_csv('/content/drive/MyDrive/music/genre_2024.csv')
-df_23 = pd.read_csv('/content/drive/MyDrive/music/genre_2023.csv')
-df_22 = pd.read_csv('/content/drive/MyDrive/music/genre_2022.csv')
-df_21 = pd.read_csv('/content/drive/MyDrive/music/genre_2021.csv')
-df_20 = pd.read_csv('/content/drive/MyDrive/music/genre_2020.csv')
-```
+<h3 align="center">데이터 활용</h3>
